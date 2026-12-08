@@ -1,0 +1,403 @@
+{
+ "clients": [
+  {
+   "id": "c1",
+   "name": "Siddharth Shirole",
+   "constituency": "Shivajinagar",
+   "region": "Pune",
+   "totalVoters": 76200,
+   "totalBooths": 367,
+   "outreach": 73,
+   "resolved": 450,
+   "pending": 247,
+   "sentiment": {
+    "positive": 55,
+    "neutral": 34,
+    "negative": 11
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 10471,
+     "outreach": 60,
+     "resolved": 32,
+     "pending": 14
+    },
+    {
+     "name": "Ward 2",
+     "voters": 21455,
+     "outreach": 69,
+     "resolved": 44,
+     "pending": 51
+    },
+    {
+     "name": "Ward 3",
+     "voters": 17548,
+     "outreach": 38,
+     "resolved": 149,
+     "pending": 32
+    },
+    {
+     "name": "Ward 4",
+     "voters": 8614,
+     "outreach": 40,
+     "resolved": 131,
+     "pending": 58
+    },
+    {
+     "name": "Ward 5",
+     "voters": 9144,
+     "outreach": 50,
+     "resolved": 43,
+     "pending": 59
+    },
+    {
+     "name": "Ward 6",
+     "voters": 8968,
+     "outreach": 87,
+     "resolved": 51,
+     "pending": 33
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "name": "Rahul Kalate",
+   "constituency": "Chinchwad",
+   "region": "PCMC, Pune",
+   "totalVoters": 70792,
+   "totalBooths": 347,
+   "outreach": 82,
+   "resolved": 274,
+   "pending": 168,
+   "sentiment": {
+    "positive": 54,
+    "neutral": 30,
+    "negative": 16
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 11622,
+     "outreach": 37,
+     "resolved": 54,
+     "pending": 42
+    },
+    {
+     "name": "Ward 2",
+     "voters": 14867,
+     "outreach": 44,
+     "resolved": 50,
+     "pending": 44
+    },
+    {
+     "name": "Ward 3",
+     "voters": 17179,
+     "outreach": 87,
+     "resolved": 66,
+     "pending": 18
+    },
+    {
+     "name": "Ward 4",
+     "voters": 17528,
+     "outreach": 71,
+     "resolved": 68,
+     "pending": 52
+    },
+    {
+     "name": "Ward 5",
+     "voters": 9596,
+     "outreach": 70,
+     "resolved": 36,
+     "pending": 12
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "name": "Atul Bhosale",
+   "constituency": "Karad South",
+   "region": "Satara",
+   "totalVoters": 101406,
+   "totalBooths": 345,
+   "outreach": 74,
+   "resolved": 670,
+   "pending": 194,
+   "sentiment": {
+    "positive": 45,
+    "neutral": 41,
+    "negative": 14
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 20734,
+     "outreach": 55,
+     "resolved": 139,
+     "pending": 63
+    },
+    {
+     "name": "Ward 2",
+     "voters": 13924,
+     "outreach": 54,
+     "resolved": 83,
+     "pending": 28
+    },
+    {
+     "name": "Ward 3",
+     "voters": 19452,
+     "outreach": 84,
+     "resolved": 82,
+     "pending": 15
+    },
+    {
+     "name": "Ward 4",
+     "voters": 17411,
+     "outreach": 54,
+     "resolved": 146,
+     "pending": 48
+    },
+    {
+     "name": "Ward 5",
+     "voters": 19951,
+     "outreach": 63,
+     "resolved": 93,
+     "pending": 14
+    },
+    {
+     "name": "Ward 6",
+     "voters": 9934,
+     "outreach": 67,
+     "resolved": 127,
+     "pending": 26
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "name": "Pankaj Bhoyar",
+   "constituency": "Wardha",
+   "region": "Vidarbha",
+   "totalVoters": 83211,
+   "totalBooths": 308,
+   "outreach": 49,
+   "resolved": 425,
+   "pending": 224,
+   "sentiment": {
+    "positive": 44,
+    "neutral": 34,
+    "negative": 22
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 18948,
+     "outreach": 39,
+     "resolved": 100,
+     "pending": 48
+    },
+    {
+     "name": "Ward 2",
+     "voters": 19391,
+     "outreach": 57,
+     "resolved": 147,
+     "pending": 63
+    },
+    {
+     "name": "Ward 3",
+     "voters": 9126,
+     "outreach": 88,
+     "resolved": 43,
+     "pending": 39
+    },
+    {
+     "name": "Ward 4",
+     "voters": 15767,
+     "outreach": 79,
+     "resolved": 36,
+     "pending": 12
+    },
+    {
+     "name": "Ward 5",
+     "voters": 19979,
+     "outreach": 79,
+     "resolved": 99,
+     "pending": 62
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "name": "Pratap Adsul",
+   "constituency": "Daryapur",
+   "region": "Amravati",
+   "totalVoters": 95022,
+   "totalBooths": 279,
+   "outreach": 57,
+   "resolved": 507,
+   "pending": 286,
+   "sentiment": {
+    "positive": 46,
+    "neutral": 32,
+    "negative": 22
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 13823,
+     "outreach": 45,
+     "resolved": 49,
+     "pending": 68
+    },
+    {
+     "name": "Ward 2",
+     "voters": 8965,
+     "outreach": 48,
+     "resolved": 93,
+     "pending": 21
+    },
+    {
+     "name": "Ward 3",
+     "voters": 20097,
+     "outreach": 50,
+     "resolved": 121,
+     "pending": 55
+    },
+    {
+     "name": "Ward 4",
+     "voters": 16134,
+     "outreach": 40,
+     "resolved": 62,
+     "pending": 62
+    },
+    {
+     "name": "Ward 5",
+     "voters": 14580,
+     "outreach": 70,
+     "resolved": 91,
+     "pending": 22
+    },
+    {
+     "name": "Ward 6",
+     "voters": 21423,
+     "outreach": 62,
+     "resolved": 91,
+     "pending": 58
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "name": "Shambhuraj Desai",
+   "constituency": "Patan",
+   "region": "Satara",
+   "totalVoters": 67774,
+   "totalBooths": 321,
+   "outreach": 73,
+   "resolved": 336,
+   "pending": 214,
+   "sentiment": {
+    "positive": 52,
+    "neutral": 26,
+    "negative": 22
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 10887,
+     "outreach": 44,
+     "resolved": 79,
+     "pending": 34
+    },
+    {
+     "name": "Ward 2",
+     "voters": 8197,
+     "outreach": 66,
+     "resolved": 66,
+     "pending": 38
+    },
+    {
+     "name": "Ward 3",
+     "voters": 12619,
+     "outreach": 35,
+     "resolved": 57,
+     "pending": 58
+    },
+    {
+     "name": "Ward 4",
+     "voters": 16758,
+     "outreach": 58,
+     "resolved": 101,
+     "pending": 21
+    },
+    {
+     "name": "Ward 5",
+     "voters": 19313,
+     "outreach": 89,
+     "resolved": 33,
+     "pending": 63
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "name": "Ravindra Chavan",
+   "constituency": "Dombivli",
+   "region": "Thane / MMR",
+   "totalVoters": 66518,
+   "totalBooths": 308,
+   "outreach": 71,
+   "resolved": 502,
+   "pending": 139,
+   "sentiment": {
+    "positive": 55,
+    "neutral": 27,
+    "negative": 18
+   },
+   "wards": [
+    {
+     "name": "Ward 1",
+     "voters": 9696,
+     "outreach": 65,
+     "resolved": 122,
+     "pending": 12
+    },
+    {
+     "name": "Ward 2",
+     "voters": 11122,
+     "outreach": 39,
+     "resolved": 73,
+     "pending": 61
+    },
+    {
+     "name": "Ward 3",
+     "voters": 10659,
+     "outreach": 42,
+     "resolved": 107,
+     "pending": 11
+    },
+    {
+     "name": "Ward 4",
+     "voters": 9677,
+     "outreach": 35,
+     "resolved": 58,
+     "pending": 17
+    },
+    {
+     "name": "Ward 5",
+     "voters": 13957,
+     "outreach": 74,
+     "resolved": 26,
+     "pending": 14
+    },
+    {
+     "name": "Ward 6",
+     "voters": 11407,
+     "outreach": 74,
+     "resolved": 116,
+     "pending": 24
+    }
+   ]
+  }
+ ]
+}
