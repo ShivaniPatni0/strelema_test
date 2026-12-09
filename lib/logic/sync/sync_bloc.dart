@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:developer';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../data/models/grievance_model.dart';
@@ -60,7 +61,8 @@ class SyncBloc extends Bloc<SyncEvent, SyncState> {
     on<SyncStarted>(_onStarted);
     on<SyncRefreshed>((e, emit) => emit(state.copyWith(items: _repo.getAll())));
     on<SyncNowPressed>(_onSyncNow);
-    on<_ConnectivityChanged>((e, emit) => emit(state.copyWith(isOnline: e.online)));
+    on<_ConnectivityChanged>(
+        (e, emit) => emit(state.copyWith(isOnline: e.online)));
   }
 
   static bool _isOnline(List<ConnectivityResult> r) =>
@@ -73,35 +75,66 @@ class SyncBloc extends Bloc<SyncEvent, SyncState> {
         .listen((r) => add(_ConnectivityChanged(_isOnline(r))));
   }
 
-  Future<void> _onSyncNow(SyncNowPressed e, Emitter<SyncState> emit) async {
-    if (state.isSyncing) return; // duplicate prevention (double taps)
+  Future<void> _onSyncNow(
+    SyncNowPressed e,
+    Emitter<SyncState> emit,
+  ) async {
+    if (state.isSyncing) return;
+
     if (!state.isOnline) {
-      emit(state.copyWith(message: 'No internet connection. Try again when online.'));
-      return;
-    }
-    final pending = _repo.getPending(); // already-synced items are never re-sent
-    if (pending.isEmpty) {
-      emit(state.copyWith(message: 'Nothing to sync'));
+      emit(state.copyWith(
+        message: 'No internet connection. Try again when online.',
+      ));
       return;
     }
 
     emit(state.copyWith(isSyncing: true));
-    var ok = 0, failed = 0;
-    for (final g in pending) {
-      try {
-        await _repo.syncOne(g);
-        ok++;
-      } catch (_) {
-        failed++;
+
+    var ok = 0;
+    var failed = 0;
+
+    try {
+      final pending = _repo.getPending();
+
+      if (pending.isEmpty) {
+        emit(state.copyWith(
+          isSyncing: false,
+          message: 'Nothing to sync',
+        ));
+        return;
       }
+
+      for (final grievance in pending) {
+        try {
+          await _repo.syncOne(grievance);
+          ok++;
+
+          print(
+            'SYNC SUCCESS: ${grievance.citizenName}',
+          );
+        } catch (error) {
+          failed++;
+
+          print('SYNC FAILED: $error');
+        }
+      }
+
+      emit(state.copyWith(
+        items: _repo.getAll(),
+        isSyncing: false,
+        message: failed == 0
+            ? 'Synced $ok item(s) successfully'
+            : 'Synced $ok, $failed failed. Tap Retry.',
+      ));
+    } catch (error) {
+      print('SYNC ERROR: $error');
+
+      emit(state.copyWith(
+        items: _repo.getAll(),
+        isSyncing: false,
+        message: 'Sync failed. Please try again.',
+      ));
     }
-    emit(state.copyWith(
-      items: _repo.getAll(),
-      isSyncing: false,
-      message: failed == 0
-          ? 'Synced $ok item(s) successfully'
-          : 'Synced $ok, $failed failed. Tap Retry.',
-    ));
   }
 
   @override
